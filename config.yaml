@@ -1,0 +1,60 @@
+test_mode: false
+camera:
+  index: 0
+  width: 1280
+  height: 720
+  show_window: false
+gestures:
+  open_palm:
+    action: shutdown
+    hold_seconds: 2.5
+    cooldown_seconds: 10
+  fist:
+    action: close_all_apps
+    hold_seconds: 1.5
+    cooldown_seconds: 8
+  peace:
+    action: lock_screen
+    hold_seconds: 1.0
+    cooldown_seconds: 5
+  thumbs_up:
+    action: none
+    hold_seconds: 0.5
+    cooldown_seconds: 2
+  point:
+    action: none
+    hold_seconds: 0.5
+    cooldown_seconds: 2
+  pinch:
+    action: shutdown
+    hold_seconds: 1.0
+    cooldown_seconds: 10
+snap:
+  enabled: true
+  action: shutdown
+  count: 2
+  window_seconds: 0.9
+  threshold: 0.25
+  cooldown_seconds: 10
+system:
+  shutdown_delay_seconds: 5
+close_all_apps:
+  exclude:
+  - explorer.exe
+  - gesture_control
+  - python.exe
+  - pythonw.exe
+  - cmd.exe
+  - WindowsTerminal.exe
+  - Code.exe
+voice:
+  enabled: true
+  cooldown_seconds: 5.0
+  gain: 3.0
+  commands:
+    open gesture: open_gesture
+    lock: lock_screen
+    shutdown: shutdown
+    sleep: sleep
+    restart: restart
+    close all: close_all_apps

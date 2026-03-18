@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Models (large binary files)
+gesture_recognizer.task
+vosk-model-small-en-us-0.15/
+*.zip
+
+# Misc
+=0.3.45
